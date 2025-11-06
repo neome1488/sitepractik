@@ -1,0 +1,520 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #ffffff;
+  color: #213547;
+}
+
+:root {
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.text-black { color: #111029;}
+.text-orange { color: #FF6800;}
+.text-blue { color: #4C40F7;}
+.text-red { color: #FF2D59;}
+.text-green { color: #4ADB61;}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.2;
+  font-weight: bold;
+}
+
+.header {
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  padding: 1rem 0;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  gap: 2rem;
+}
+
+.logotip{
+  display:flex;
+  align-items: center;
+}
+
+.logotip img{
+  height: 48px;
+  width: auto;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  color: #6B6B6B;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header-button {
+  background: #4c40f7;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+/* снизу вумен */
+
+.wumentext { 
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  min-height: 80vh;     
+  line-height: 1.2px;
+  font-size: 12px;
+  margin-top: -100px;
+}
+
+/* картинка вумен */
+
+.wumentext-visual {
+  position: relative;  /* Для z-индекса */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* текст слева от вумен */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* маленький текст слева от вумен */
+
+.text-grey { 
+  color: #6B6B6B; 
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+/* кнопка гетстартед */
+.getstarted-button {
+  background: #4c40f7;
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  transition: all 0.3s;
+  margin-top: 20px;
+}
+
+/* вторая часть */
+.text2part {
+  max-width: 800px;
+  margin-left: 230px;
+  color: #ff2d59; 
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 70px;
+}
+
+/* черный текст */
+.blackstar2part {
+  max-width: 800px;
+  margin-left: 230px;
+  color: #111029; 
+  font-size: 0.7rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px; 
+  margin-top: 40px; 
+}
+
+/* Первая карточка */
+.cardtop {
+  text-align: center;
+  height: 350px;
+  width: 275px;
+  border-radius: 5%;
+  background-color: #ffffff;
+}
+
+.cardtop:hover {
+  background-color: #4c40f7;
+}
+
+.cardtop:hover p, .cardtop:hover strong {
+  color: #ffffff; 
+}
+
+/* Общие стили для изображений и стрелок  */
+.carddesign {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+.arroww {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Вторая карточка */
+.card2 {
+  text-align: center;
+  height: 350px;
+  width: 275px;
+  border-radius: 5%;
+  background-color: #ffffff;
+  margin-bottom: 0; 
+}
+
+.card2:hover {
+  background-color: #4c40f7; 
+}
+
+.card2:hover p, .card2:hover strong {
+  color: #ffffff; 
+}
+
+.carddesign {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+/*Третья карточка */
+.card3 {
+  text-align: center;
+  height: 350px;
+  width: 275px;
+  border-radius: 5%;
+  background-color: #ffffff;
+  margin-bottom: 0; 
+}
+
+.card3:hover {
+  background-color: #4c40f7; 
+}
+
+.card3:hover p, .card2:hover strong {
+  color: #ffffff; 
+}
+
+.cardwebdev {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Четвертая карточка */
+.cardtop {
+  text-align: center;
+  height: 350px;
+  width: 275px;
+  border-radius: 5%;
+  background-color: #ffffff;
+}
+
+.cardtop:hover {
+  background-color: #4c40f7;
+}
+
+.cardtop:hover p, .cardtop:hover strong {
+  color: #ffffff; 
+}
+
+/* Общие стили для изображений и стрелок  */
+.carddesign {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+.arroww {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Пятая карточка */
+.card2 {
+  text-align: center;
+  height: 350px;
+  width: 275px;
+  border-radius: 5%;
+  background-color: #ffffff;
+  margin-bottom: 0; 
+}
+
+.card2:hover {
+  background-color: #4c40f7; 
+}
+
+.card2:hover p, .card2:hover strong {
+  color: #ffffff; 
+}
+
+.carddesign {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+/*Шестая карточка */
+.card3 {
+  text-align: center;
+  height: 350px;
+  width: 275px;
+  border-radius: 5%;
+  background-color: #ffffff;
+  margin-bottom: 0; 
+}
+
+.card3:hover {
+  background-color: #4c40f7; 
+}
+
+.card3:hover p, .card2:hover strong {
+  color: #ffffff; 
+}
+
+.cardwebdev {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+/* третья часть */
+
+.text3part {
+  max-width: 800px;
+  margin-left: 230px;
+  color: #ff2d59; 
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 70px;
+}
+
+/* черный текст */
+.blackstar3part {
+  color: #111029; 
+  font-size: 0.7rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 20px;
+  max-width: 1000px;
+  margin-left: 130px;
+}
+
+/* картинка с людьми */
+
+.Fonstola{
+  margin-left: 0px;
+  height: auto;
+  width: 1300px;
+}
+
+/* 4 часть сайта */
+
+/* Главный контейнер: две колонки */
+.main-section {
+  display: flex;
+  max-width: 1200px; /* Ширина макета */
+  margin: 80px auto 0; /* Отступ сверху + центрирование */
+  gap: 60px; /* Отступ между колонками, как на макете */
+  padding: 0 20px;
+  box-sizing: border-box;
+  align-items: flex-start; /* Выравнивание по верху */
+}
+
+/* Карточки: 2x2 grid с разной высотой */
+.kartochka {
+  margin-left: 100px;
+  flex: 1; /* ~50% ширины */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto; /* Авто-высота для "ступенек" */
+  gap: 24px; /* Отступы между карточками */
+  max-width: 480px; /* Не шире текста */
+}
+
+/* Базовый стиль карточек (как "картинки" на макете) */
+.card {
+  width: 100%;
+  border-radius: 16px; /* Закругление углов */
+  background-color: #F8FAFC; /* Светло-голубой фон */
+  padding: 32px 24px; /* Внутренние отступы для "воздуха" */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  min-height: 140px; /* Мин. высота, но растёт по тексту */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; /* Шрифт как в макете */
+}
+
+.card h2 {
+  font-size: 2.25rem; /* Большое число */
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  line-height: 1.1;
+}
+
+.card p {
+  font-size: 0.875rem; /* Маленький текст */
+  color: #64748B; /* Серый цвет */
+  margin: 0;
+  line-height: 1.4; /* Для точных переносов */
+}
+
+/* Цвета чисел (точно как на макете) */
+.text-blue { color: #6366F1; } /* Синий для 70K+ */
+.text-orange { color: #F59E0B; } /* Оранжевый для 100+ */
+.text-red { color: #EF4444; } /* Красный для 10M+ */
+.text-green { color: #10B981; } /* Зелёный для 200+ */
+
+/* Текст справа */
+.customer {
+  flex: 1;
+  max-width: 420px; /* Узкий блок, как на макете */
+  align-self: flex-start;
+  margin-left: 50px;
+}
+
+.customertexst h1 {
+  font-size: 2.75rem; /* Большой заголовок */
+  font-weight: 700;
+  color: #0F172A; /* Тёмный */
+  line-height: 1.1;
+  margin-bottom: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.weserve {
+  margin-top: 0; /* Без лишнего отступа */
+  font-size: 1rem;
+  color: #475569; /* Серый параграф */
+  line-height: 1.7; /* Расстояние строк */
+  margin-bottom: 32px;
+}
+
+.weserve p {
+  margin: 0;
+}
+
+.classcgalochkoi {
+  margin-top: 0;
+}
+
+.list-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px; /* Отступы между пунктами */
+  font-size: 0.95rem;
+  color: #374151;
+  line-height: 1.5;
+}
+
+.list-item:last-child {
+  margin-bottom: 0;
+}
+
+.checkmark {
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+  flex-shrink: 0;
+  /* Если галочка не синяя, добавьте: filter: hue-rotate(210deg) brightness(1.2); */
+}
+
+.list-item span {
+  flex: 1;
+}
+
+
+/* 5 часть сайт */
+
+.text5part {
+  max-width: 800px;
+  margin-left: 430px;
+  max-width: 400px; 
+  width: 100%;
+  color: #ff2d59; 
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 300px;
+}
+
+.blackstar5part {
+  width: 100%;
+  color: #111029; 
+  font-size: 0.7rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 20px;
+  max-width: 800px;
+  margin-left: 230px;
+}
+
+.pizzas{
+  margin-top: 10px;
+  padding: 60px;
+  max-width: 1200px;
+  max-height: 100%;
+}
+
+.pizza{
+  margin-top: 10px;
+  padding: 60px;
+  max-width: 100%;
+  max-height: 100%;
+}
